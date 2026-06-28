@@ -1,0 +1,51 @@
+2026-06-21 20:51:19 | INFO     | __main__:<module>:3 | Application Started
+2026-06-21 20:51:19 | SUCCESS  | __main__:<module>:4 | Logger Working
+2026-06-21 20:51:19 | WARNING  | __main__:<module>:5 | Test Warning
+2026-06-21 20:51:19 | ERROR    | __main__:<module>:6 | Test Error
+2026-06-21 20:54:01 | INFO     | __main__:<module>:3 | Application Started
+2026-06-21 20:54:01 | SUCCESS  | __main__:<module>:4 | Logger Working
+2026-06-21 20:54:01 | WARNING  | __main__:<module>:5 | Test Warning
+2026-06-21 20:54:01 | ERROR    | __main__:<module>:6 | Test Error
+2026-06-21 20:55:55 | INFO     | __main__:<module>:3 | Application Started
+2026-06-21 20:55:55 | SUCCESS  | __main__:<module>:4 | Logger Working
+2026-06-21 20:55:55 | WARNING  | __main__:<module>:5 | Test Warning
+2026-06-21 20:55:55 | ERROR    | __main__:<module>:6 | Test Error
+2026-06-21 21:20:27 | INFO     | __main__:<module>:3 | Application Started
+2026-06-21 21:20:27 | SUCCESS  | __main__:<module>:4 | Logger Working
+2026-06-21 21:20:27 | WARNING  | __main__:<module>:5 | Test Warning
+2026-06-21 21:20:27 | ERROR    | __main__:<module>:6 | Test Error
+2026-06-21 21:25:24 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at database\appointments.xlsx
+2026-06-21 21:25:24 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Test Patient
+2026-06-21 21:25:24 | WARNING  | services.excel_service:book_appointment:70 | Duplicate booking blocked for Dr. Sharma on 2099-01-01 at 10:00
+2026-06-21 21:28:43 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmplmaiyxlx\appointments.xlsx
+2026-06-21 21:28:43 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Test Patient
+2026-06-21 21:28:43 | INFO     | services.booking_service:book_appointment:59 | Booking rejected for Test Patient: Dr. Sharma is already booked for this slot.
+2026-06-21 22:47:38 | INFO     | ai.gemini_service:extract_appointment_details:39 | Gemini extracted intent: book_appointment
+2026-06-21 22:50:56 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmpk33ys9cb\appointments.xlsx
+2026-06-21 22:50:56 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Rahul Sharma
+2026-06-21 22:50:56 | INFO     | services.booking_service:book_appointment:59 | Booking rejected for Rahul Sharma: Dr. Shubham is already booked for this slot.
+2026-06-21 23:18:38 | INFO     | app:on_startup:33 | Dental AI Receptionist started
+2026-06-27 10:51:21 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmp0kmpyu2e\appointments.xlsx
+2026-06-27 10:51:21 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Amit Patil
+2026-06-27 10:51:21 | INFO     | services.booking_service:book_appointment:59 | Booking rejected for Amit Patil: Dr. Shubham is already booked for this slot.
+2026-06-27 10:51:21 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 2 for Neha Rao
+2026-06-27 11:00:14 | INFO     | ai.gemini_service:extract_appointment_details:39 | Gemini extracted intent: book_appointment
+2026-06-27 11:01:53 | INFO     | ai.gemini_service:extract_appointment_details:39 | Gemini extracted intent: book_appointment
+2026-06-27 11:03:06 | INFO     | ai.gemini_service:extract_appointment_details:39 | Gemini extracted intent: book_appointment
+2026-06-27 11:06:43 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmpgtl8llfc\appointments.xlsx
+2026-06-27 11:06:48 | INFO     | ai.gemini_service:extract_appointment_details:39 | Gemini extracted intent: book_appointment
+2026-06-27 11:06:48 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Priya Mehta
+2026-06-27 11:10:21 | WARNING  | services.sms_service:send_sms:48 | SMS not sent: TWILIO_PHONE_NUMBER is not configured in .env.
+2026-06-27 11:13:05 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmprebrhlc4\appointments.xlsx
+2026-06-27 11:13:05 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Amit Patil
+2026-06-27 11:13:05 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmp5m_t2b71\appointments.xlsx
+2026-06-27 11:13:05 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Amit Patil
+2026-06-27 11:13:05 | WARNING  | services.receptionist_service:handle_patient_message:78 | Appointment booked but SMS failed: Twilio trial number not verified.
+2026-06-27 11:15:35 | WARNING  | services.whatsapp_service:send_message:62 | WhatsApp notification not sent: DOCTOR_WHATSAPP_NUMBER is not configured in .env.
+2026-06-27 11:20:51 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmptkhzsj78\appointments.xlsx
+2026-06-27 11:20:51 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Amit Patil
+2026-06-27 11:20:51 | INFO     | services.excel_service:initialize_workbook:52 | Created appointment workbook at C:\Users\91996\AppData\Local\Temp\tmp5oq_0fl6\appointments.xlsx
+2026-06-27 11:20:51 | INFO     | services.excel_service:book_appointment:89 | Booked appointment 1 for Amit Patil
+2026-06-27 11:20:51 | WARNING  | services.receptionist_service:handle_patient_message:88 | Appointment booked but WhatsApp notification failed: WhatsApp Web was not ready.
+2026-06-27 11:24:05 | INFO     | api.twilio_routes:process_speech:55 | Incoming call speech from +911234567890: Book appointment tomorrow at ten
+2026-06-27 11:24:05 | INFO     | api.twilio_routes:process_speech:55 | Incoming call speech from +911234567890: 
